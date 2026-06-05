@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hyy There</h1>
+    <h2>Share your details by clicking below link</h2>
+    <a href="{% url 'click'%}">Click here</a>
+
+    <a href="{%url 'home'%}">HOME</a>
+
+    <a href="{%url 'view'%}">View</a>
+
+    
+
+    
+{%if messages%}
+    {%for msg in messages%}
+    <script>
+        alert('{{msg}}');
+    </script>
+    {%endfor%}
+{%endif%}
+</body>
+</html>
